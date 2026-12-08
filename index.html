@@ -8,10 +8,14 @@
 </head> <!-- Fin des réglages -->
 <body> <!-- Contenu visible -->
   <nav> <!-- Menu -->
+    <a href="#" data-en="Home">Accueil</a> <!-- Retour en haut -->
     <a href="#apropos" data-en="About">À propos</a> <!-- Lien vers À propos -->
-    <a href="#parcours" data-en="Background">Parcours</a> <!-- Lien vers Parcours -->
+    <a href="#parcours" data-en="Resume">CV</a> <!-- Lien vers Parcours -->
     <a href="#competences" data-en="Skills">Compétences</a> <!-- Lien vers Compétences -->
     <a href="#projets" data-en="Projects">Projets</a> <!-- Lien vers Projets -->
+    <a href="#lettre" data-en="Letter">Lettre</a> <!-- Lien -->
+    <a href="#tps" data-en="Labs">TP</a> <!-- Lien -->
+    <a href="#veille" data-en="Tech watch">Veille</a> <!-- Lien -->
     <a href="#contact" data-en="Contact">Contact</a> <!-- Lien vers Contact -->
     <button id="theme" type="button">Mode sombre</button> <!-- Change le thème -->
     <button id="langue" type="button" aria-label="Switch to English"> <!-- Bouton de langue -->
@@ -39,9 +43,14 @@
       <h2 data-en="About">À propos</h2> <!-- Titre -->
       <p data-en="Hello! I am 18 years old and a BTS SIO student (a two-year IT degree). I am passionate about computing and enjoy building useful, easy-to-use websites. Curious and motivated, I want to improve through real projects and work experience.">Bonjour ! J’ai 18 ans et je suis étudiant en BTS SIO (Services Informatiques aux Organisations). Passionné d’informatique, j’aime créer des sites web utiles et faciles à utiliser. Curieux et motivé, je souhaite progresser à travers des projets concrets et une expérience en entreprise.</p> <!-- Présentation -->
     </section> <!-- Fin À propos -->
-    <section id="parcours"> <!-- Section Parcours -->
-      <h2 data-en="Background">Parcours</h2> <!-- Titre -->
-      <div class="etape"> <!-- Début d’une étape -->
+    <section id="parcours">
+<p class="centre"><a class="telecharger" href="cv.pdf" download data-en="Download my CV (PDF, in French)">Télécharger mon CV (PDF)</a></p> <!-- CV en PDF --> <!-- Section Parcours -->
+      <h2 data-en="Resume">CV</h2> <!-- Titre -->
+      <div class="etape"> <!-- BTS -->
+<strong data-en="Current">En cours</strong> <!-- Date -->
+<h3 data-en="BTS SIO (two-year IT degree)">BTS SIO</h3> <!-- Diplôme -->
+</div> <!-- Fin BTS -->
+<div class="etape"> <!-- Début d’une étape -->
         <strong>2024-2026</strong> <!-- Date -->
         <h3 data-en="French Baccalaureate, Saint-Rémi high school (Amiens)">Baccalauréat, lycée Saint-Rémi (Amiens)</h3> <!-- Intitulé -->
         <p data-en="Majors: management, economics and law.">Spécialités : management, économie et droit.</p> <!-- Détail -->
@@ -70,7 +79,72 @@
       <p class="centre" data-en="Languages: French (native), Spanish (B1), English (A2).">Langues : français (langue maternelle), espagnol (B1), anglais (A2).</p> <!-- Langues -->
       <p class="centre" data-en="Interests: coding and new technologies.">Passions : le codage et les nouvelles technologies.</p> <!-- Passions -->
     </section> <!-- Fin Compétences -->
-    <section id="projets"> <!-- Section Projets -->
+    <section id="lettre"> <!-- Section Lettre de motivation -->
+<h2 data-en="Cover letter">Lettre de motivation</h2> <!-- Titre -->
+<details> <!-- Lettre repliable -->
+<summary>Version française</summary> <!-- Titre cliquable -->
+<p>Madame, Monsieur,</p> <!-- Paragraphe -->
+<p>Âgé de 18 ans, je suis étudiant en BTS SIO et je recherche un stage dans votre entreprise, du [date de début] au [date de fin].</p> <!-- Paragraphe -->
+<p>J’ai créé le site d’une auto-école et celui du Comité de la Somme de pétanque, avec un compte administrateur pour chacun. Ces projets m’ont donné le goût de répondre à de vrais besoins.</p> <!-- Paragraphe -->
+<p>Curieux et motivé, je souhaite mettre mes connaissances au service de votre équipe et continuer à apprendre. Je serais heureux de vous rencontrer.</p> <!-- Paragraphe -->
+<p>Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.</p> <!-- Paragraphe -->
+<p>Lukas Perin</p> <!-- Paragraphe -->
+<a class="telecharger" href="lettre-fr.pdf" download>Télécharger en PDF</a> <!-- PDF -->
+</details> <!-- Fin lettre -->
+<details> <!-- Lettre repliable -->
+<summary>English version</summary> <!-- Titre cliquable -->
+<p>Dear Sir or Madam,</p> <!-- Paragraphe -->
+<p>I am 18 years old, a BTS SIO (IT) student, and I am looking for an internship in your company from [start date] to [end date].</p> <!-- Paragraphe -->
+<p>I built the website of a driving school and that of the Somme pétanque committee, each with an admin account. These projects made me enjoy meeting real needs.</p> <!-- Paragraphe -->
+<p>I am curious and motivated, and I would like to help your team while continuing to learn. I would be glad to meet you.</p> <!-- Paragraphe -->
+<p>Yours faithfully,</p> <!-- Paragraphe -->
+<p>Lukas Perin</p> <!-- Paragraphe -->
+<a class="telecharger" href="lettre-en.pdf" download>Download as PDF</a> <!-- PDF -->
+</details> <!-- Fin lettre -->
+</section> <!-- Fin Lettre de motivation -->
+<section id="tps"> <!-- Section TP -->
+<h2 data-en="Practical work">Travaux pratiques</h2> <!-- Titre -->
+<h3 data-en="Year 1">1re année</h3> <!-- Année -->
+<details> <!-- TP repliable -->
+<summary data-en="TP01: Virtualisation with VirtualBox">TP01 : Virtualisation avec VirtualBox</summary> <!-- Titre cliquable -->
+<p data-en="1. Created a virtual machine and installed Windows with partitions.">1. Création d’une machine virtuelle et installation de Windows avec partitions.</p> <!-- Étape 1 -->
+<p data-en="2. Managed accounts, groups and access rights.">2. Gestion des comptes, des groupes et des droits d’accès.</p> <!-- Étape 2 -->
+<p data-en="3. Set up a Windows XP and Windows 7 multiboot.">3. Mise en place d’un multiboot Windows XP et Windows 7.</p> <!-- Étape 3 -->
+<p data-en="4. Shared folders and snapshots.">4. Dossiers partagés et instantanés (snapshots).</p> <!-- Étape 4 -->
+</details> <!-- Fin du TP -->
+<details> <!-- TP repliable -->
+<summary data-en="TP02: Windows configuration">TP02 : Paramétrage de Windows</summary> <!-- Titre cliquable -->
+<p data-en="1. Organised the workspace and configured the system.">1. Organisation de l’espace de travail et configuration du système.</p> <!-- Étape 1 -->
+<p data-en="2. Restricted features using the Registry and AppLocker.">2. Restriction de fonctionnalités avec le Registre et AppLocker.</p> <!-- Étape 2 -->
+<p data-en="3. Security: account lockout, auditing and encryption.">3. Sécurisation : verrouillage de compte, audit et chiffrement.</p> <!-- Étape 3 -->
+<p data-en="4. Maintenance: backup and USB repair drive.">4. Maintenance : sauvegarde et clé USB de réparation.</p> <!-- Étape 4 -->
+</details> <!-- Fin du TP -->
+<details> <!-- TP repliable -->
+<summary data-en="TP3a: Introduction to the network simulator">TP3a : Découverte du simulateur réseau</summary> <!-- Titre cliquable -->
+<p data-en="1. Built a local network with stations and a hub.">1. Création d’un réseau local avec stations et concentrateur.</p> <!-- Étape 1 -->
+<p data-en="2. Sent unicast and broadcast frames.">2. Envoi de trames unicast et broadcast.</p> <!-- Étape 2 -->
+<p data-en="3. IP addressing, subnet masks and ping tests.">3. Adressage IP, masques et tests avec ping.</p> <!-- Étape 3 -->
+</details> <!-- Fin du TP -->
+<details> <!-- TP repliable -->
+<summary data-en="TP3b: Interconnection, access layer">TP3b : Interconnexion, couche d’accès</summary> <!-- Titre cliquable -->
+<p data-en="1. Studied broadcasting, collisions and CSMA/CD.">1. Étude de la diffusion, des collisions et de CSMA/CD.</p> <!-- Étape 1 -->
+<p data-en="2. Compared cables and full duplex.">2. Comparaison des câbles et du full duplex.</p> <!-- Étape 2 -->
+<p data-en="3. Analysed the switch, its MAC table, and collision and broadcast domains.">3. Analyse du commutateur, de sa table MAC et des domaines de collision et de diffusion.</p> <!-- Étape 3 -->
+</details> <!-- Fin du TP -->
+<details> <!-- TP repliable -->
+<summary data-en="TP3c: Address resolution (ARP)">TP3c : Résolution d’adresse (ARP)</summary> <!-- Titre cliquable -->
+<p data-en="1. Observed ARP requests and replies.">1. Observation des requêtes et réponses ARP.</p> <!-- Étape 1 -->
+<p data-en="2. Analysed ARP caches.">2. Analyse des caches ARP.</p> <!-- Étape 2 -->
+<p data-en="3. Studied encapsulation through a router.">3. Étude de l’encapsulation à travers un routeur.</p> <!-- Étape 3 -->
+</details> <!-- Fin du TP -->
+<details> <!-- TP repliable -->
+<summary data-en="TP3d: Routing and Internet access">TP3d : Routage et accès Internet</summary> <!-- Titre cliquable -->
+<p data-en="1. Configured subnets, a router and gateways.">1. Configuration de sous-réseaux, d’un routeur et de passerelles.</p> <!-- Étape 1 -->
+<p data-en="2. Analysed routing tables and routing between sites.">2. Analyse des tables de routage et routage entre sites.</p> <!-- Étape 2 -->
+<p data-en="3. Internet access with NAT/PAT and web server setup.">3. Accès Internet avec NAT/PAT et mise en place d’un serveur web.</p> <!-- Étape 3 -->
+</details> <!-- Fin du TP -->
+</section> <!-- Fin Travaux pratiques -->
+<section id="projets"> <!-- Section Projets -->
       <h2 data-en="Personal projects">Projets personnels</h2> <!-- Titre -->
       <div class="grille"> <!-- Range les cartes côte à côte -->
         <article> <!-- Carte 1 -->
@@ -85,7 +159,45 @@
         </article> <!-- Fin carte 2 -->
       </div> <!-- Fin de la grille -->
     </section> <!-- Fin Projets -->
-    <section id="contact"> <!-- Section Contact -->
+    <section id="roles"> <!-- Section Mon rôle dans les projets -->
+<h2 data-en="My role in the projects">Mon rôle dans les projets</h2> <!-- Titre -->
+<div class="grille"> <!-- Grille -->
+<article> <!-- Carte -->
+<h3 data-en="Driving school">Auto-école</h3> <!-- Titre -->
+<p data-en="1. Needs: to be completed.">1. Besoin : à compléter.</p> <!-- Étape -->
+<p data-en="2. Design: to be completed.">2. Conception : à compléter.</p> <!-- Étape -->
+<p data-en="3. Development: website and admin account.">3. Développement : création du site et du compte administrateur.</p> <!-- Étape -->
+<p data-en="4. Testing and release: to be completed.">4. Tests et mise en ligne : à compléter.</p> <!-- Étape -->
+</article> <!-- Fin carte -->
+<article> <!-- Carte -->
+<h3 data-en="Pétanque committee">Comité de pétanque</h3> <!-- Titre -->
+<p data-en="1. Needs: to be completed.">1. Besoin : à compléter.</p> <!-- Étape -->
+<p data-en="2. Design: to be completed.">2. Conception : à compléter.</p> <!-- Étape -->
+<p data-en="3. Development: website and admin account, PWA app.">3. Développement : création du site et du compte administrateur, application PWA.</p> <!-- Étape -->
+<p data-en="4. Testing and release: to be completed.">4. Tests et mise en ligne : à compléter.</p> <!-- Étape -->
+</article> <!-- Fin carte -->
+</div> <!-- Fin grille -->
+</section> <!-- Fin Mon rôle dans les projets -->
+<section id="veille"> <!-- Section Veille technologique -->
+<h2 data-en="Technology watch">Veille technologique</h2> <!-- Titre -->
+<div class="grille"> <!-- Grille -->
+<article> <!-- Carte -->
+<h3 data-en="Cybersecurity">Cybersécurité</h3> <!-- Titre -->
+<p data-en="Sources: CERT-FR, ANSSI.">Sources suivies : CERT-FR, ANSSI.</p> <!-- Étape -->
+<p data-en="Method and frequency: to be completed.">Méthode et fréquence : à compléter.</p> <!-- Étape -->
+<p data-en="Results: to be completed.">Résultats : à compléter.</p> <!-- Étape -->
+<p data-en="My analysis: to be completed.">Mon analyse : à compléter.</p> <!-- Étape -->
+</article> <!-- Fin carte -->
+<article> <!-- Carte -->
+<h3 data-en="Artificial intelligence">Intelligence artificielle</h3> <!-- Titre -->
+<p data-en="Sources: CNIL, Numerama.">Sources suivies : CNIL, Numerama.</p> <!-- Étape -->
+<p data-en="Method and frequency: to be completed.">Méthode et fréquence : à compléter.</p> <!-- Étape -->
+<p data-en="Results: to be completed.">Résultats : à compléter.</p> <!-- Étape -->
+<p data-en="My analysis: to be completed.">Mon analyse : à compléter.</p> <!-- Étape -->
+</article> <!-- Fin carte -->
+</div> <!-- Fin grille -->
+</section> <!-- Fin Veille technologique -->
+<section id="contact"> <!-- Section Contact -->
       <h2 data-en="Contact">Contact</h2> <!-- Titre -->
       <p><a href="mailto:lukasperin.80@gmail.com">lukasperin.80@gmail.com</a></p> <!-- E-mail à remplacer -->
       <p><a href="https://github.com/lukasprn2" data-en="My GitHub">Mon GitHub</a></p> <!-- Pseudo à remplacer -->
