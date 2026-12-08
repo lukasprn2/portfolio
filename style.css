@@ -1,14 +1,14 @@
 :root { /* Couleurs du thème clair */
-  --fond: #f5f7fb; /* Fond de page */
+  --fond: #effaf6; /* Fond de page */
   --carte: #ffffff; /* Fond des cartes */
-  --texte: #18233d; /* Texte */
-  --accent: #2450c8; /* Liens et boutons */
+  --texte: #12302a; /* Texte */
+  --accent: #047857; /* Liens et boutons */
 } /* Fin des couleurs claires */
 body.sombre { /* Couleurs du thème sombre */
-  --fond: #0f1628; /* Fond de page */
-  --carte: #1a243d; /* Fond des cartes */
-  --texte: #e7ecf7; /* Texte */
-  --accent: #8facff; /* Liens et boutons */
+  --fond: #071a17; /* Fond de page */
+  --carte: #0f2b26; /* Fond des cartes */
+  --texte: #e6f5ef; /* Texte */
+  --accent: #6ee7b7; /* Liens et boutons */
 } /* Fin des couleurs sombres */
 html { scroll-behavior: smooth; } /* Défilement doux */
 body { /* Style général */
@@ -34,7 +34,7 @@ button { font: inherit; cursor: pointer; } /* Style du bouton de thème */
 header { /* Bannière */
   padding: 90px 20px; /* Grande marge intérieure */
   text-align: center; /* Texte centré */
-  background: #142a63; /* Bleu foncé */
+  background: #064e3b; /* Vert foncé */
   color: #ffffff; /* Texte blanc */
 } /* Fin de la bannière */
 h1 { font-size: clamp(2.4rem, 8vw, 4rem); margin: 0; line-height: 1.1; } /* Grand nom adaptable */
@@ -43,7 +43,7 @@ h1 { font-size: clamp(2.4rem, 8vw, 4rem); margin: 0; line-height: 1.1; } /* Gran
   margin-top: 12px; /* Espace au-dessus */
   padding: 12px 24px; /* Taille du bouton */
   background: #ffffff; /* Fond blanc */
-  color: #142a63; /* Texte bleu */
+  color: #064e3b; /* Texte vert */
   border-radius: 8px; /* Coins arrondis */
   font-weight: 600; /* Texte épais */
   text-decoration: none; /* Non souligné */
@@ -62,12 +62,12 @@ article { /* Carte de projet */
   padding: 24px; /* Marge intérieure */
   border-radius: 12px; /* Coins arrondis */
   border-top: 4px solid var(--accent); /* Liseré coloré */
-  box-shadow: 0 6px 18px rgb(20 42 99 / 12%); /* Ombre légère */
+  box-shadow: 0 6px 18px rgb(6 78 59 / 12%); /* Ombre légère */
 } /* Fin de la carte */
 footer { text-align: center; padding: 24px; } /* Pied de page centré */
 header { /* Bannière plus travaillée */
   padding: 130px 20px; /* Plus haute */
-  background: linear-gradient(135deg, #0b1640, #2450c8 60%, #0f8b8d); /* Dégradé */
+  background: linear-gradient(135deg, #064e3b, #047857 60%, #0e7490); /* Dégradé */
   clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%); /* Bas en diagonale */
 } /* Fin de la bannière */
 header p { font-size: 1.25rem; } /* Accroche plus grande */
@@ -99,10 +99,10 @@ article:hover, .bouton:hover { transform: translateY(-5px); } /* Soulève au sur
 .etape h3, .etape p { margin: 0; } /* Texte resserré */
 .etape strong { color: var(--accent); } /* Date colorée */
 .centre { text-align: center; } /* Texte centré */
-:root { --accent: #7b2ff7; --fond: #f6f1ff; } /* Violet vif et fond lavande */
-body.sombre { --accent: #c4a1ff; --fond: #130c26; --carte: #21163d; } /* Version sombre */
+:root { --accent: #047857; --fond: #effaf6; } /* Vert émeraude et fond menthe */
+body.sombre { --accent: #6ee7b7; --fond: #071a17; --carte: #0f2b26; } /* Version sombre */
 header { /* Bannière colorée */
-  background: linear-gradient(120deg, #4a00e0, #8e2de2, #d6247a, #e8590c); /* Quatre couleurs */
+  background: linear-gradient(120deg, #064e3b, #0f766e, #0e7490, #a16207); /* Quatre couleurs */
   background-size: 300% 300%; /* Dégradé agrandi pour bouger */
   animation: couleurs 10s ease infinite alternate; /* Animation en boucle */
 } /* Fin de la bannière */
@@ -111,14 +111,14 @@ header { /* Bannière colorée */
   to { background-position: 100% 50%; } /* Arrivée */
 } /* Fin de l’animation */
 h1 { text-shadow: 0 4px 20px rgb(0 0 0 / 30%); } /* Ombre sous le nom */
-.bouton { border-radius: 40px; color: #4a00e0; box-shadow: 0 8px 24px rgb(0 0 0 / 25%); } /* Bouton arrondi */
+.bouton { border-radius: 40px; color: #064e3b; box-shadow: 0 8px 24px rgb(0 0 0 / 25%); } /* Bouton arrondi */
 nav a { font-weight: 600; } /* Menu en gras */
-h2::after { width: 90px; background: linear-gradient(90deg, #7b2ff7, #e8590c); } /* Trait multicolore */
-li { border: 0; color: #ffffff; background: linear-gradient(120deg, #5b13d6, #c21f75); } /* Étiquettes colorées */
-article { border-top: 8px solid #7b2ff7; border-radius: 22px; } /* Cartes arrondies */
-article:nth-child(2) { border-top-color: #d6247a; } /* Deuxième carte rose */
-article:nth-child(3) { border-top-color: #e8590c; } /* Troisième carte orange */
-article:hover { box-shadow: 0 16px 36px rgb(123 47 247 / 35%); } /* Halo au survol */
+h2::after { width: 90px; background: linear-gradient(90deg, #047857, #a16207); } /* Trait multicolore */
+li { border: 0; color: #ffffff; background: linear-gradient(120deg, #065f46, #0e7490); } /* Étiquettes colorées */
+article { border-top: 8px solid #047857; border-radius: 22px; } /* Cartes arrondies */
+article:nth-child(2) { border-top-color: #0e7490; } /* Deuxième carte bleu canard */
+article:nth-child(3) { border-top-color: #a16207; } /* Troisième carte dorée */
+article:hover { box-shadow: 0 16px 36px rgb(4 120 87 / 35%); } /* Halo au survol */
 .etape { /* Étapes en cartes */
   background: var(--carte); /* Fond */
   border-left: 6px solid var(--accent); /* Bande colorée */
@@ -126,7 +126,7 @@ article:hover { box-shadow: 0 16px 36px rgb(123 47 247 / 35%); } /* Halo au surv
   padding: 18px 22px; /* Marge intérieure */
   margin-bottom: 16px; /* Espace entre les étapes */
 } /* Fin des étapes */
-footer { background: linear-gradient(90deg, #4a00e0, #a81d6b); color: #ffffff; } /* Pied de page coloré */
+footer { background: linear-gradient(90deg, #064e3b, #155e75); color: #ffffff; } /* Pied de page coloré */
 @media (prefers-reduced-motion: reduce) { header { animation: none; } } /* Respecte le réglage sans animation */
 nav { /* Nouvelle barre flottante */
   top: 12px; /* Décalée du haut */
@@ -137,7 +137,7 @@ nav { /* Nouvelle barre flottante */
   gap: 6px; /* Liens rapprochés */
   padding: 8px; /* Marge intérieure */
   border-radius: 30px; /* Forme arrondie */
-  box-shadow: 0 8px 28px rgb(74 0 224 / 25%); /* Ombre violette */
+  box-shadow: 0 8px 28px rgb(6 78 59 / 25%); /* Ombre verte */
 } /* Fin de la barre */
 nav a, nav button { /* Liens et bouton */
   padding: 6px 14px; /* Zone cliquable */
@@ -145,7 +145,7 @@ nav a, nav button { /* Liens et bouton */
   color: var(--texte); /* Couleur du texte */
 } /* Fin des liens et du bouton */
 nav a:hover, nav a:focus-visible { /* Au survol ou au clavier */
-  background: linear-gradient(120deg, #5b13d6, #c21f75); /* Fond coloré */
+  background: linear-gradient(120deg, #065f46, #0e7490); /* Fond coloré */
   color: #ffffff; /* Texte blanc */
 } /* Fin du survol */
 nav button { border: 2px solid var(--accent); background: transparent; } /* Bouton de thème */
@@ -157,7 +157,7 @@ section { transition: opacity 0.6s, transform 0.6s; } /* Apparition douce */
 @media (max-width: 600px) { nav { position: static; } } /* Menu non fixe sur mobile */
 @media (prefers-reduced-motion: reduce) { section { transition: none; } } /* Sans animation */
 #tps h3 { text-align: center; } /* Année centrée */
-details { padding: 0; overflow: hidden; box-shadow: 0 6px 18px rgb(74 0 224 / 15%); } /* Bloc avec ombre */
+details { padding: 0; overflow: hidden; box-shadow: 0 6px 18px rgb(6 78 59 / 15%); } /* Bloc avec ombre */
 summary { /* Bouton qui ouvre le bloc */
   display: flex; /* Titre et signe sur une ligne */
   justify-content: space-between; /* Signe à droite */
@@ -166,7 +166,7 @@ summary { /* Bouton qui ouvre le bloc */
   padding: 18px 22px; /* Grande zone cliquable */
   list-style: none; /* Retire la flèche d’origine */
   color: #ffffff; /* Texte blanc */
-  background: linear-gradient(120deg, #4a00e0, #a81d6b); /* Dégradé */
+  background: linear-gradient(120deg, #064e3b, #155e75); /* Dégradé */
 } /* Fin du bouton */
 summary::-webkit-details-marker { display: none; } /* Retire la flèche sur Safari */
 summary::after { content: "+"; font-size: 1.6rem; line-height: 1; } /* Signe plus */
@@ -179,10 +179,10 @@ details p { margin: 14px 22px; } /* Marge du texte */
   display: inline-block; /* Permet les marges */
   padding: 11px 24px; /* Taille */
   border-radius: 30px; /* Forme arrondie */
-  background: linear-gradient(120deg, #5b13d6, #c21f75); /* Dégradé */
+  background: linear-gradient(120deg, #065f46, #0e7490); /* Dégradé */
   color: #ffffff; /* Texte blanc */
   text-decoration: none; /* Non souligné */
-  box-shadow: 0 6px 16px rgb(91 19 214 / 35%); /* Ombre */
+  box-shadow: 0 6px 16px rgb(6 95 70 / 35%); /* Ombre */
 } /* Fin des boutons */
 details .telecharger { margin: 4px 22px 20px; } /* Place dans la lettre */
 .telecharger:hover { filter: brightness(1.15); } /* Effet au survol */
