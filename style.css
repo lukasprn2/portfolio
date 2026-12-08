@@ -65,3 +65,30 @@ article { /* Carte de projet */
   box-shadow: 0 6px 18px rgb(20 42 99 / 12%); /* Ombre légère */
 } /* Fin de la carte */
 footer { text-align: center; padding: 24px; } /* Pied de page centré */
+header { /* Bannière plus travaillée */
+  padding: 130px 20px; /* Plus haute */
+  background: linear-gradient(135deg, #0b1640, #2450c8 60%, #0f8b8d); /* Dégradé */
+  clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%); /* Bas en diagonale */
+} /* Fin de la bannière */
+header p { font-size: 1.25rem; } /* Accroche plus grande */
+h2 { font-size: 1.9rem; text-align: center; } /* Titres centrés */
+h2::after { /* Trait décoratif sous les titres */
+  content: ""; /* Élément vide */
+  display: block; /* Sur sa propre ligne */
+  width: 60px; /* Largeur */
+  height: 4px; /* Épaisseur */
+  margin: 6px auto 0; /* Centré */
+  background: var(--accent); /* Couleur */
+  border-radius: 2px; /* Bouts arrondis */
+} /* Fin du trait */
+#apropos p { /* Encadré de présentation */
+  background: var(--carte); /* Fond */
+  padding: 28px; /* Marge intérieure */
+  border-radius: 12px; /* Coins arrondis */
+  border-left: 5px solid var(--accent); /* Bande à gauche */
+} /* Fin de l’encadré */
+ul { justify-content: center; } /* Compétences centrées */
+li { border: 1px solid var(--accent); font-weight: 600; } /* Étiquettes bordées */
+article, .bouton { transition: transform 0.2s; } /* Mouvement doux */
+article:hover, .bouton:hover { transform: translateY(-5px); } /* Soulève au survol */
+#contact { text-align: center; } /* Contact centré */
