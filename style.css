@@ -128,3 +128,24 @@ article:hover { box-shadow: 0 16px 36px rgb(123 47 247 / 35%); } /* Halo au surv
 } /* Fin des étapes */
 footer { background: linear-gradient(90deg, #4a00e0, #a81d6b); color: #ffffff; } /* Pied de page coloré */
 @media (prefers-reduced-motion: reduce) { header { animation: none; } } /* Respecte le réglage sans animation */
+nav { /* Nouvelle barre flottante */
+  top: 12px; /* Décalée du haut */
+  z-index: 10; /* Passe au-dessus du contenu */
+  width: fit-content; /* Largeur selon le contenu */
+  max-width: calc(100% - 48px); /* Marge sur mobile */
+  margin: 12px auto; /* Centrée */
+  gap: 6px; /* Liens rapprochés */
+  padding: 8px; /* Marge intérieure */
+  border-radius: 30px; /* Forme arrondie */
+  box-shadow: 0 8px 28px rgb(74 0 224 / 25%); /* Ombre violette */
+} /* Fin de la barre */
+nav a, nav button { /* Liens et bouton */
+  padding: 6px 14px; /* Zone cliquable */
+  border-radius: 20px; /* Forme de pilule */
+  color: var(--texte); /* Couleur du texte */
+} /* Fin des liens et du bouton */
+nav a:hover, nav a:focus-visible { /* Au survol ou au clavier */
+  background: linear-gradient(120deg, #5b13d6, #c21f75); /* Fond coloré */
+  color: #ffffff; /* Texte blanc */
+} /* Fin du survol */
+nav button { border: 2px solid var(--accent); background: transparent; } /* Bouton de thème */
