@@ -9,12 +9,14 @@
 <body> <!-- Contenu visible -->
   <nav> <!-- Menu -->
     <a href="#apropos">À propos</a> <!-- Lien vers À propos -->
+    <a href="#parcours">Parcours</a> <!-- Lien vers Parcours -->
     <a href="#competences">Compétences</a> <!-- Lien vers Compétences -->
     <a href="#projets">Projets</a> <!-- Lien vers Projets -->
     <a href="#contact">Contact</a> <!-- Lien vers Contact -->
     <button id="theme" type="button">Mode sombre</button> <!-- Change le thème -->
   </nav> <!-- Fin du menu -->
   <header> <!-- Bannière d’accueil -->
+    <div class="initiales">LP</div> <!-- Pastille avec vos initiales -->
     <h1>Lukas Perin</h1> <!-- Votre nom -->
     <p>Étudiant en BTS SIO : je crée des sites clairs et utiles.</p> <!-- Accroche -->
     <a class="bouton" href="cv.pdf" download>Télécharger mon CV</a> <!-- Télécharge le PDF -->
@@ -24,6 +26,24 @@
       <h2>À propos</h2> <!-- Titre -->
       <p>Bonjour ! J’ai 18 ans et je suis étudiant en BTS SIO (Services Informatiques aux Organisations). Passionné d’informatique, j’aime créer des sites web utiles et faciles à utiliser. Curieux et motivé, je souhaite progresser à travers des projets concrets et une expérience en entreprise.</p> <!-- Présentation -->
     </section> <!-- Fin À propos -->
+    <section id="parcours"> <!-- Section Parcours -->
+      <h2>Parcours</h2> <!-- Titre -->
+      <div class="etape"> <!-- Début d’une étape -->
+        <strong>2024-2026</strong> <!-- Date -->
+        <h3>Baccalauréat, lycée Saint-Rémi (Amiens)</h3> <!-- Intitulé -->
+        <p>Spécialités : management, économie et droit.</p> <!-- Détail -->
+      </div> <!-- Fin de l’étape -->
+      <div class="etape"> <!-- Début d’une étape -->
+        <strong>Février 2025</strong> <!-- Date -->
+        <h3>Stage chez Diruy (Amiens)</h3> <!-- Intitulé -->
+        <p>Codage, communication et comptabilité.</p> <!-- Détail -->
+      </div> <!-- Fin de l’étape -->
+      <div class="etape"> <!-- Début d’une étape -->
+        <strong>02/2023-24</strong> <!-- Date -->
+        <h3>Stage chez Courbet (Amiens)</h3> <!-- Intitulé -->
+        <p>Vente, management et relations clients.</p> <!-- Détail -->
+      </div> <!-- Fin de l’étape -->
+    </section> <!-- Fin Parcours -->
     <section id="competences"> <!-- Section Compétences -->
       <h2>Compétences</h2> <!-- Titre -->
       <ul> <!-- Liste -->
@@ -31,19 +51,23 @@
         <li>CSS</li> <!-- Compétence 2 -->
         <li>JavaScript</li> <!-- Compétence 3 -->
         <li>Git et GitHub</li> <!-- Compétence 4 -->
+        <li>Visual Studio</li> <!-- Logiciel -->
+        <li>Canva</li> <!-- Logiciel -->
       </ul> <!-- Fin de la liste -->
+      <p class="centre">Langues : français (langue maternelle), espagnol (B1), anglais (A2).</p> <!-- Langues -->
+      <p class="centre">Passions : le codage et les nouvelles technologies.</p> <!-- Passions -->
     </section> <!-- Fin Compétences -->
     <section id="projets"> <!-- Section Projets -->
       <h2>Projets personnels</h2> <!-- Titre -->
       <div class="grille"> <!-- Range les cartes côte à côte -->
         <article> <!-- Carte 1 -->
           <h3>Auto-École de Longueau</h3> <!-- Nom du projet -->
-          <p>Tarifs, véhicules, équipe, avis, rendez-vous et espace d’administration avec Firebase.</p> <!-- Description -->
+          <p>Création du site et d’un compte administrateur avec Firebase : tarifs, véhicules, avis et rendez-vous.</p> <!-- Description -->
           <a href="https://autoecoledelongueau.github.io/autoecoledelongueau/" target="_blank" rel="noopener">Visiter le site</a> <!-- Ouvre un nouvel onglet -->
         </article> <!-- Fin carte 1 -->
         <article> <!-- Carte 2 -->
           <h3>Comité de la Somme de pétanque</h3> <!-- Nom du projet -->
-          <p>Site officiel du comité FFPJP : informations, résultats, calendriers et contact.</p> <!-- Description -->
+          <p>Création du site officiel, d’un compte administrateur et d’une application installable (PWA).</p> <!-- Description -->
           <a href="https://somme-petanque-cd80-ffpjp.com/" target="_blank" rel="noopener">Visiter le site</a> <!-- Ouvre un nouvel onglet -->
         </article> <!-- Fin carte 2 -->
       </div> <!-- Fin de la grille -->

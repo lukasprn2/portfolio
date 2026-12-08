@@ -92,3 +92,21 @@ li { border: 1px solid var(--accent); font-weight: 600; } /* Étiquettes bordée
 article, .bouton { transition: transform 0.2s; } /* Mouvement doux */
 article:hover, .bouton:hover { transform: translateY(-5px); } /* Soulève au survol */
 #contact { text-align: center; } /* Contact centré */
+.initiales { /* Pastille des initiales */
+  width: 90px; /* Largeur */
+  height: 90px; /* Hauteur */
+  margin: 0 auto 16px; /* Centrée */
+  display: grid; /* Permet de centrer le texte */
+  place-items: center; /* Texte au milieu */
+  border: 3px solid #ffffff; /* Contour blanc */
+  border-radius: 50%; /* Forme ronde */
+  font-size: 2rem; /* Grandes lettres */
+  font-weight: 700; /* Lettres épaisses */
+} /* Fin de la pastille */
+.etape { /* Étape de la frise */
+  border-left: 3px solid var(--accent); /* Ligne verticale */
+  padding: 0 0 18px 22px; /* Espace autour du texte */
+} /* Fin de l’étape */
+.etape h3, .etape p { margin: 0; } /* Texte resserré */
+.etape strong { color: var(--accent); } /* Date colorée */
+.centre { text-align: center; } /* Texte centré */
