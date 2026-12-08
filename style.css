@@ -92,17 +92,6 @@ li { border: 1px solid var(--accent); font-weight: 600; } /* Étiquettes bordée
 article, .bouton { transition: transform 0.2s; } /* Mouvement doux */
 article:hover, .bouton:hover { transform: translateY(-5px); } /* Soulève au survol */
 #contact { text-align: center; } /* Contact centré */
-.initiales { /* Pastille des initiales */
-  width: 90px; /* Largeur */
-  height: 90px; /* Hauteur */
-  margin: 0 auto 16px; /* Centrée */
-  display: grid; /* Permet de centrer le texte */
-  place-items: center; /* Texte au milieu */
-  border: 3px solid #ffffff; /* Contour blanc */
-  border-radius: 50%; /* Forme ronde */
-  font-size: 2rem; /* Grandes lettres */
-  font-weight: 700; /* Lettres épaisses */
-} /* Fin de la pastille */
 .etape { /* Étape de la frise */
   border-left: 3px solid var(--accent); /* Ligne verticale */
   padding: 0 0 18px 22px; /* Espace autour du texte */
@@ -110,3 +99,32 @@ article:hover, .bouton:hover { transform: translateY(-5px); } /* Soulève au sur
 .etape h3, .etape p { margin: 0; } /* Texte resserré */
 .etape strong { color: var(--accent); } /* Date colorée */
 .centre { text-align: center; } /* Texte centré */
+:root { --accent: #7b2ff7; --fond: #f6f1ff; } /* Violet vif et fond lavande */
+body.sombre { --accent: #c4a1ff; --fond: #130c26; --carte: #21163d; } /* Version sombre */
+header { /* Bannière colorée */
+  background: linear-gradient(120deg, #4a00e0, #8e2de2, #d6247a, #e8590c); /* Quatre couleurs */
+  background-size: 300% 300%; /* Dégradé agrandi pour bouger */
+  animation: couleurs 10s ease infinite alternate; /* Animation en boucle */
+} /* Fin de la bannière */
+@keyframes couleurs { /* Mouvement du dégradé */
+  from { background-position: 0% 50%; } /* Départ */
+  to { background-position: 100% 50%; } /* Arrivée */
+} /* Fin de l’animation */
+h1 { text-shadow: 0 4px 20px rgb(0 0 0 / 30%); } /* Ombre sous le nom */
+.bouton { border-radius: 40px; color: #4a00e0; box-shadow: 0 8px 24px rgb(0 0 0 / 25%); } /* Bouton arrondi */
+nav a { font-weight: 600; } /* Menu en gras */
+h2::after { width: 90px; background: linear-gradient(90deg, #7b2ff7, #e8590c); } /* Trait multicolore */
+li { border: 0; color: #ffffff; background: linear-gradient(120deg, #5b13d6, #c21f75); } /* Étiquettes colorées */
+article { border-top: 8px solid #7b2ff7; border-radius: 22px; } /* Cartes arrondies */
+article:nth-child(2) { border-top-color: #d6247a; } /* Deuxième carte rose */
+article:nth-child(3) { border-top-color: #e8590c; } /* Troisième carte orange */
+article:hover { box-shadow: 0 16px 36px rgb(123 47 247 / 35%); } /* Halo au survol */
+.etape { /* Étapes en cartes */
+  background: var(--carte); /* Fond */
+  border-left: 6px solid var(--accent); /* Bande colorée */
+  border-radius: 14px; /* Coins arrondis */
+  padding: 18px 22px; /* Marge intérieure */
+  margin-bottom: 16px; /* Espace entre les étapes */
+} /* Fin des étapes */
+footer { background: linear-gradient(90deg, #4a00e0, #a81d6b); color: #ffffff; } /* Pied de page coloré */
+@media (prefers-reduced-motion: reduce) { header { animation: none; } } /* Respecte le réglage sans animation */
