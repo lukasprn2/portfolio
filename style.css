@@ -149,3 +149,40 @@ nav a:hover, nav a:focus-visible { /* Au survol ou au clavier */
   color: #ffffff; /* Texte blanc */
 } /* Fin du survol */
 nav button { border: 2px solid var(--accent); background: transparent; } /* Bouton de thème */
+details { background: var(--carte); padding: 18px; border-radius: 14px; margin-bottom: 14px; } /* Bloc lettre */
+summary { cursor: pointer; font-weight: 700; } /* Titre cliquable */
+.telecharger { font-weight: 700; } /* Liens PDF */
+.cache { opacity: 0; transform: translateY(30px); } /* Avant l’apparition */
+section { transition: opacity 0.6s, transform 0.6s; } /* Apparition douce */
+@media (max-width: 600px) { nav { position: static; } } /* Menu non fixe sur mobile */
+@media (prefers-reduced-motion: reduce) { section { transition: none; } } /* Sans animation */
+#tps h3 { text-align: center; } /* Année centrée */
+details { padding: 0; overflow: hidden; box-shadow: 0 6px 18px rgb(74 0 224 / 15%); } /* Bloc avec ombre */
+summary { /* Bouton qui ouvre le bloc */
+  display: flex; /* Titre et signe sur une ligne */
+  justify-content: space-between; /* Signe à droite */
+  align-items: center; /* Alignement vertical */
+  gap: 12px; /* Espace minimal */
+  padding: 18px 22px; /* Grande zone cliquable */
+  list-style: none; /* Retire la flèche d’origine */
+  color: #ffffff; /* Texte blanc */
+  background: linear-gradient(120deg, #4a00e0, #a81d6b); /* Dégradé */
+} /* Fin du bouton */
+summary::-webkit-details-marker { display: none; } /* Retire la flèche sur Safari */
+summary::after { content: "+"; font-size: 1.6rem; line-height: 1; } /* Signe plus */
+details[open] summary::after { content: "−"; } /* Signe moins si ouvert */
+summary:hover { filter: brightness(1.2); } /* Éclaircit au survol */
+summary:focus-visible { outline: 3px solid #ffb703; outline-offset: -5px; } /* Repère au clavier */
+details p, #apropos p { overflow-wrap: anywhere; } /* Évite les débordements */
+details p { margin: 14px 22px; } /* Marge du texte */
+.telecharger { /* Boutons de téléchargement */
+  display: inline-block; /* Permet les marges */
+  padding: 11px 24px; /* Taille */
+  border-radius: 30px; /* Forme arrondie */
+  background: linear-gradient(120deg, #5b13d6, #c21f75); /* Dégradé */
+  color: #ffffff; /* Texte blanc */
+  text-decoration: none; /* Non souligné */
+  box-shadow: 0 6px 16px rgb(91 19 214 / 35%); /* Ombre */
+} /* Fin des boutons */
+details .telecharger { margin: 4px 22px 20px; } /* Place dans la lettre */
+.telecharger:hover { filter: brightness(1.15); } /* Effet au survol */
