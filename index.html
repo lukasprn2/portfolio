@@ -8,73 +8,87 @@
 </head> <!-- Fin des réglages -->
 <body> <!-- Contenu visible -->
   <nav> <!-- Menu -->
-    <a href="#apropos">À propos</a> <!-- Lien vers À propos -->
-    <a href="#parcours">Parcours</a> <!-- Lien vers Parcours -->
-    <a href="#competences">Compétences</a> <!-- Lien vers Compétences -->
-    <a href="#projets">Projets</a> <!-- Lien vers Projets -->
-    <a href="#contact">Contact</a> <!-- Lien vers Contact -->
+    <a href="#apropos" data-en="About">À propos</a> <!-- Lien vers À propos -->
+    <a href="#parcours" data-en="Background">Parcours</a> <!-- Lien vers Parcours -->
+    <a href="#competences" data-en="Skills">Compétences</a> <!-- Lien vers Compétences -->
+    <a href="#projets" data-en="Projects">Projets</a> <!-- Lien vers Projets -->
+    <a href="#contact" data-en="Contact">Contact</a> <!-- Lien vers Contact -->
     <button id="theme" type="button">Mode sombre</button> <!-- Change le thème -->
+    <button id="langue" type="button" aria-label="Switch to English"> <!-- Bouton de langue -->
+      <svg id="drapeau-en" viewBox="0 0 60 30" width="28" height="14"> <!-- Drapeau britannique -->
+        <path fill="#012169" d="M0 0h60v30H0z"/> <!-- Fond bleu -->
+        <path stroke="#fff" stroke-width="6" d="M0 0l60 30M60 0L0 30"/> <!-- Diagonales blanches -->
+        <path stroke="#c8102e" stroke-width="2" d="M0 0l60 30M60 0L0 30"/> <!-- Diagonales rouges -->
+        <path stroke="#fff" stroke-width="10" d="M30 0v30M0 15h60"/> <!-- Croix blanche -->
+        <path stroke="#c8102e" stroke-width="6" d="M30 0v30M0 15h60"/> <!-- Croix rouge -->
+      </svg> <!-- Fin du drapeau britannique -->
+      <svg id="drapeau-fr" viewBox="0 0 3 2" width="24" height="16" style="display:none"> <!-- Drapeau français -->
+        <path fill="#002395" d="M0 0h1v2H0z"/> <!-- Bande bleue -->
+        <path fill="#fff" d="M1 0h1v2H1z"/> <!-- Bande blanche -->
+        <path fill="#ed2939" d="M2 0h1v2H2z"/> <!-- Bande rouge -->
+      </svg> <!-- Fin du drapeau français -->
+    </button> <!-- Fin du bouton de langue -->
   </nav> <!-- Fin du menu -->
   <header> <!-- Bannière d’accueil -->
     <h1>Lukas Perin</h1> <!-- Votre nom -->
-    <p>Étudiant en BTS SIO : je crée des sites clairs et utiles.</p> <!-- Accroche -->
-    <a class="bouton" href="cv.pdf" download>Télécharger mon CV</a> <!-- Télécharge le PDF -->
+    <p data-en="BTS SIO (IT) student: I build clear and useful websites.">Étudiant en BTS SIO : je crée des sites clairs et utiles.</p> <!-- Accroche -->
+    <a class="bouton" href="cv.pdf" download data-en="Download my CV (in French)">Télécharger mon CV</a> <!-- Télécharge le PDF -->
   </header> <!-- Fin de la bannière -->
   <main> <!-- Contenu principal -->
     <section id="apropos"> <!-- Section À propos -->
-      <h2>À propos</h2> <!-- Titre -->
-      <p>Bonjour ! J’ai 18 ans et je suis étudiant en BTS SIO (Services Informatiques aux Organisations). Passionné d’informatique, j’aime créer des sites web utiles et faciles à utiliser. Curieux et motivé, je souhaite progresser à travers des projets concrets et une expérience en entreprise.</p> <!-- Présentation -->
+      <h2 data-en="About">À propos</h2> <!-- Titre -->
+      <p data-en="Hello! I am 18 years old and a BTS SIO student (a two-year IT degree). I am passionate about computing and enjoy building useful, easy-to-use websites. Curious and motivated, I want to improve through real projects and work experience.">Bonjour ! J’ai 18 ans et je suis étudiant en BTS SIO (Services Informatiques aux Organisations). Passionné d’informatique, j’aime créer des sites web utiles et faciles à utiliser. Curieux et motivé, je souhaite progresser à travers des projets concrets et une expérience en entreprise.</p> <!-- Présentation -->
     </section> <!-- Fin À propos -->
     <section id="parcours"> <!-- Section Parcours -->
-      <h2>Parcours</h2> <!-- Titre -->
+      <h2 data-en="Background">Parcours</h2> <!-- Titre -->
       <div class="etape"> <!-- Début d’une étape -->
         <strong>2024-2026</strong> <!-- Date -->
-        <h3>Baccalauréat, lycée Saint-Rémi (Amiens)</h3> <!-- Intitulé -->
-        <p>Spécialités : management, économie et droit.</p> <!-- Détail -->
+        <h3 data-en="French Baccalaureate, Saint-Rémi high school (Amiens)">Baccalauréat, lycée Saint-Rémi (Amiens)</h3> <!-- Intitulé -->
+        <p data-en="Majors: management, economics and law.">Spécialités : management, économie et droit.</p> <!-- Détail -->
       </div> <!-- Fin de l’étape -->
       <div class="etape"> <!-- Début d’une étape -->
-        <strong>Février 2025</strong> <!-- Date -->
-        <h3>Stage chez Diruy (Amiens)</h3> <!-- Intitulé -->
-        <p>Codage, communication et comptabilité.</p> <!-- Détail -->
+        <strong data-en="February 2025">Février 2025</strong> <!-- Date -->
+        <h3 data-en="Internship at Diruy (Amiens)">Stage chez Diruy (Amiens)</h3> <!-- Intitulé -->
+        <p data-en="Coding, communication and accounting.">Codage, communication et comptabilité.</p> <!-- Détail -->
       </div> <!-- Fin de l’étape -->
       <div class="etape"> <!-- Début d’une étape -->
         <strong>02/2023-24</strong> <!-- Date -->
-        <h3>Stage chez Courbet (Amiens)</h3> <!-- Intitulé -->
-        <p>Vente, management et relations clients.</p> <!-- Détail -->
+        <h3 data-en="Internship at Courbet (Amiens)">Stage chez Courbet (Amiens)</h3> <!-- Intitulé -->
+        <p data-en="Sales, management and customer relations.">Vente, management et relations clients.</p> <!-- Détail -->
       </div> <!-- Fin de l’étape -->
     </section> <!-- Fin Parcours -->
     <section id="competences"> <!-- Section Compétences -->
-      <h2>Compétences</h2> <!-- Titre -->
+      <h2 data-en="Skills">Compétences</h2> <!-- Titre -->
       <ul> <!-- Liste -->
         <li>HTML</li> <!-- Compétence 1 -->
         <li>CSS</li> <!-- Compétence 2 -->
         <li>JavaScript</li> <!-- Compétence 3 -->
-        <li>GitHub</li> <!-- Compétence 4 -->
+        <li data-en="Git and GitHub">Git et GitHub</li> <!-- Compétence 4 -->
         <li>Visual Studio</li> <!-- Logiciel -->
         <li>Canva</li> <!-- Logiciel -->
       </ul> <!-- Fin de la liste -->
-      <p class="centre">Langues : français (langue maternelle), espagnol (B1), anglais (A2).</p> <!-- Langues -->
-      <p class="centre">Passions : le codage et les nouvelles technologies.</p> <!-- Passions -->
+      <p class="centre" data-en="Languages: French (native), Spanish (B1), English (A2).">Langues : français (langue maternelle), espagnol (B1), anglais (A2).</p> <!-- Langues -->
+      <p class="centre" data-en="Interests: coding and new technologies.">Passions : le codage et les nouvelles technologies.</p> <!-- Passions -->
     </section> <!-- Fin Compétences -->
     <section id="projets"> <!-- Section Projets -->
-      <h2>Projets personnels</h2> <!-- Titre -->
+      <h2 data-en="Personal projects">Projets personnels</h2> <!-- Titre -->
       <div class="grille"> <!-- Range les cartes côte à côte -->
         <article> <!-- Carte 1 -->
-          <h3>Auto-École de Longueau</h3> <!-- Nom du projet -->
-          <p>Création du site et d’un compte administrateur avec Firebase : tarifs, véhicules, avis et rendez-vous.</p> <!-- Description -->
-          <a href="https://autoecoledelongueau.github.io/autoecoledelongueau/" target="_blank" rel="noopener">Visiter le site</a> <!-- Ouvre un nouvel onglet -->
+          <h3 data-en="Longueau driving school">Auto-École de Longueau</h3> <!-- Nom du projet -->
+          <p data-en="Website and admin account built with Firebase: prices, vehicles, reviews and bookings.">Création du site et d’un compte administrateur avec Firebase : tarifs, véhicules, avis et rendez-vous.</p> <!-- Description -->
+          <a href="https://autoecoledelongueau.github.io/autoecoledelongueau/" target="_blank" rel="noopener" data-en="Visit the website">Visiter le site</a> <!-- Ouvre un nouvel onglet -->
         </article> <!-- Fin carte 1 -->
         <article> <!-- Carte 2 -->
-          <h3>Comité de la Somme de pétanque</h3> <!-- Nom du projet -->
-          <p>Création du site officiel, d’un compte administrateur et d’une application installable (PWA).</p> <!-- Description -->
-          <a href="https://somme-petanque-cd80-ffpjp.com/" target="_blank" rel="noopener">Visiter le site</a> <!-- Ouvre un nouvel onglet -->
+          <h3 data-en="Somme pétanque committee">Comité de la Somme de pétanque</h3> <!-- Nom du projet -->
+          <p data-en="Official website, admin account and installable app (PWA).">Création du site officiel, d’un compte administrateur et d’une application installable (PWA).</p> <!-- Description -->
+          <a href="https://somme-petanque-cd80-ffpjp.com/" target="_blank" rel="noopener" data-en="Visit the website">Visiter le site</a> <!-- Ouvre un nouvel onglet -->
         </article> <!-- Fin carte 2 -->
       </div> <!-- Fin de la grille -->
     </section> <!-- Fin Projets -->
     <section id="contact"> <!-- Section Contact -->
-      <h2>Contact</h2> <!-- Titre -->
+      <h2 data-en="Contact">Contact</h2> <!-- Titre -->
       <p><a href="mailto:lukasperin.80@gmail.com">lukasperin.80@gmail.com</a></p> <!-- E-mail à remplacer -->
-      <p><a href="https://github.com/lukasprn2">Mon GitHub</a></p> <!-- Pseudo à remplacer -->
+      <p><a href="https://github.com/lukasprn2" data-en="My GitHub">Mon GitHub</a></p> <!-- Pseudo à remplacer -->
     </section> <!-- Fin Contact -->
   </main> <!-- Fin du contenu -->
   <footer>© <span id="annee"></span> Lukas Perin</footer> <!-- Pied de page -->
