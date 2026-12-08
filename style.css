@@ -1,29 +1,67 @@
-:root { --fond: #ffffff; --texte: #1d2433; --accent: #2447d5; }
-body.sombre { --fond: #141a2a; --texte: #e8ecf5; --accent: #93aaff; }
-
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  line-height: 1.6;
-  background: var(--fond);
-  color: var(--texte);
-}
-nav, header, main, footer { max-width: 700px; margin: auto; padding: 20px; }
-nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
-a { color: var(--accent); }
-button { margin-left: auto; font: inherit; cursor: pointer; }
-header { padding-top: 60px; padding-bottom: 40px; }
-h1 { font-size: 3rem; margin: 0; line-height: 1.1; }
-h2 { border-bottom: 3px solid var(--accent); padding-bottom: 4px; }
-section { margin-bottom: 40px; }
-.bouton {
-  display: inline-block;
-  padding: 10px 18px;
-  background: var(--accent);
-  color: var(--fond);
-  border-radius: 6px;
-  text-decoration: none;
-}
-.competences { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
-.competences li { border: 1px solid var(--accent); border-radius: 20px; padding: 4px 14px; }
+:root { /* Couleurs du thème clair */
+  --fond: #f5f7fb; /* Fond de page */
+  --carte: #ffffff; /* Fond des cartes */
+  --texte: #18233d; /* Texte */
+  --accent: #2450c8; /* Liens et boutons */
+} /* Fin des couleurs claires */
+body.sombre { /* Couleurs du thème sombre */
+  --fond: #0f1628; /* Fond de page */
+  --carte: #1a243d; /* Fond des cartes */
+  --texte: #e7ecf7; /* Texte */
+  --accent: #8facff; /* Liens et boutons */
+} /* Fin des couleurs sombres */
+html { scroll-behavior: smooth; } /* Défilement doux */
+body { /* Style général */
+  margin: 0; /* Supprime la marge */
+  font-family: system-ui, sans-serif; /* Police du système */
+  line-height: 1.6; /* Espace entre les lignes */
+  background: var(--fond); /* Applique le fond */
+  color: var(--texte); /* Applique la couleur du texte */
+} /* Fin du style général */
+a { color: var(--accent); } /* Couleur des liens */
+nav { /* Menu */
+  position: sticky; /* Reste visible */
+  top: 0; /* Collé en haut */
+  display: flex; /* Éléments en ligne */
+  flex-wrap: wrap; /* Retour à la ligne sur mobile */
+  justify-content: center; /* Centre le menu */
+  gap: 20px; /* Espace entre les liens */
+  padding: 14px; /* Marge intérieure */
+  background: var(--carte); /* Fond du menu */
+} /* Fin du menu */
+nav a { text-decoration: none; } /* Liens non soulignés */
+button { font: inherit; cursor: pointer; } /* Style du bouton de thème */
+header { /* Bannière */
+  padding: 90px 20px; /* Grande marge intérieure */
+  text-align: center; /* Texte centré */
+  background: #142a63; /* Bleu foncé */
+  color: #ffffff; /* Texte blanc */
+} /* Fin de la bannière */
+h1 { font-size: clamp(2.4rem, 8vw, 4rem); margin: 0; line-height: 1.1; } /* Grand nom adaptable */
+.bouton { /* Bouton du CV */
+  display: inline-block; /* Permet les marges */
+  margin-top: 12px; /* Espace au-dessus */
+  padding: 12px 24px; /* Taille du bouton */
+  background: #ffffff; /* Fond blanc */
+  color: #142a63; /* Texte bleu */
+  border-radius: 8px; /* Coins arrondis */
+  font-weight: 600; /* Texte épais */
+  text-decoration: none; /* Non souligné */
+} /* Fin du bouton */
+main { max-width: 850px; margin: auto; padding: 20px; } /* Centre le contenu */
+section { padding: 30px 0; scroll-margin-top: 70px; } /* Espace sous le menu */
+ul { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; } /* Compétences en ligne */
+li { background: var(--carte); padding: 8px 18px; border-radius: 20px; } /* Forme d’étiquette */
+.grille { /* Grille des projets */
+  display: grid; /* Mode grille */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* Colonnes adaptables */
+  gap: 20px; /* Espace entre les cartes */
+} /* Fin de la grille */
+article { /* Carte de projet */
+  background: var(--carte); /* Fond de carte */
+  padding: 24px; /* Marge intérieure */
+  border-radius: 12px; /* Coins arrondis */
+  border-top: 4px solid var(--accent); /* Liseré coloré */
+  box-shadow: 0 6px 18px rgb(20 42 99 / 12%); /* Ombre légère */
+} /* Fin de la carte */
+footer { text-align: center; padding: 24px; } /* Pied de page centré */
